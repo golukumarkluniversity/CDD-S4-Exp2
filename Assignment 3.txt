@@ -1,0 +1,94 @@
+Form Validations
+-------------------
+ - Form is used to collect data from user
+ - Purpose of form validation: 
+                    to validate the data provided by the user
+ - The different form validations are 
+    a. name
+    b. password
+    c. mobile number
+    d. email
+    e. date
+
+
+c. mobile number
+Ex: p1.html
+--------------------
+<head>
+    <script>
+        function validation() {
+            let mobile = document.myname.mobile.value;
+            let pattern = /^[6-9]\d{9}$/; 
+            if (mobile == "") {
+                window.alert("Mobile number cannot be empty");
+            } else if (!pattern.test(mobile)) {
+                window.alert("Invalid mobile number. It should be a 10-digit number starting with 6-9.");
+            } else {
+                window.alert("Valid mobile number");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Mobile Number: <input type="text" name="mobile"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>
+----------------------
+
+d. email
+Ex:p2.html
+--------------------
+<head>
+    <script>
+        function validation() {
+            let email = document.myname.email.value;
+            let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;     
+            if (email == "") {
+                window.alert("Email cannot be empty");
+            } else if (!pattern.test(email)) {
+                window.alert("Invalid email format");
+            } else {
+                window.alert("Valid email");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Email: <input type="text" name="email"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>
+---------------------
+
+e. date
+Ex:p3.html
+----------------------
+<head>
+    <script>
+        function validation() {
+            let date = document.myname.date.value;
+            if (date == "") {
+                window.alert("Date cannot be empty");
+            } else {
+                window.alert("Valid date");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Date: <input type="date" name="date"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>
+
+
+
+
+
+
+
+

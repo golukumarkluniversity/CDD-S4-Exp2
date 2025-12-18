@@ -1,0 +1,21 @@
+<head>
+    <script>
+        function validation() {
+            let mobile = document.myname.mobile.value;
+            let pattern = /^[6-9]\d{9}$/; 
+            if (mobile == "") {
+                window.alert("Mobile number cannot be empty");
+            } else if (!pattern.test(mobile)) {
+                window.alert("Invalid mobile number. It should be a 10-digit number starting with 6-9.");
+            } else {
+                window.alert("Valid mobile number");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Mobile Number: <input type="text" name="mobile"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>

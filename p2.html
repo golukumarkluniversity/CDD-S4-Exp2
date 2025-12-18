@@ -1,0 +1,22 @@
+<head>
+    <script>
+        function validation() {
+            let email = document.myname.email.value;
+            let pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;     
+            if (email == "") {
+                window.alert("Email cannot be empty");
+            } else if (!pattern.test(email)) {
+                window.alert("Invalid email format");
+            } else {
+                window.alert("Valid email");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Email: <input type="text" name="email"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>
+

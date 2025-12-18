@@ -1,0 +1,18 @@
+<head>
+    <script>
+        function validation() {
+            let date = document.myname.date.value;
+            if (date == "") {
+                window.alert("Date cannot be empty");
+            } else {
+                window.alert("Valid date");
+            }
+        }
+    </script>
+</head>
+<body>
+    <form name="myname" onsubmit="validation(); return false;">
+        Date: <input type="date" name="date"><br>
+        <input type="submit" value="Click Here">
+    </form>
+</body>
